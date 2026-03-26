@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Cat Profile Csards</title>
+    <style>
+      .grid-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        column-gap: 25px;
+        margin: 0 auto;
+        padding: 0 10px;
+      }
+
+      img {
+          width: 100%;
+          vertical-align: middle;
+      } 
+
+      h2 {
+          margin: 0;
+          margin-left: 10px;
+          margin-top: 15px;
+          font-weight: 900;
+          font-family: Roboto;
+      }
+
+      .willow, .koa {
+          box-shadow: 1px 1px 10px rgb(177, 177, 177);
+          border-radius: 8px;
+      }
+
+      #willow, #koa {
+          height: 400px;
+      }
+
+      #Willow {
+          width: 50px;
+          height: 50px;
+          border-radius: 50%;
+          font-family: Sans-Serif;
+          margin-top: 5px;
+      }
+
+      .profile-info {
+          display: inline-block;
+          color: rgb(64, 64, 64);
+          font-size: 1.3rem;
+          font-weight: 400;
+          margin-left: 5px;
+      }
+
+      button {
+          margin: 0;
+          background-color: rgb(44, 112, 237);
+          padding: 10px 20px;
+          color: white;
+          font-weight: 500;
+          font-size: 1.2rem;
+          font-family: Sans-Serif;
+          margin-top: 5px;
+          cursor: pointer;
+          border: none;
+          border-radius: 8px;
+      }
+
+      .profile-container {
+          margin: 0;
+          margin-left: 10px;
+          padding-bottom: 5px;
+      }
+
+    </style>
+  </head>
+  <body>
+    <div class="grid-container">
+      <div class="willow">
+        <div>
+          <img id="willow" src="willow.PNG" alt="cat photo">
+        </div>
+        <h2>Willow</h2>
+        <div class="profile-container">
+          <img id="Willow" src="willow.JPG" alt="willow the cat">
+          <p class="profile-info">2 mutual friends</p><br>
+          <button type="submit">Add Friend</button>
+        </div>
+      </div>
+      <div class="koa">
+        <div>
+          <img id="koa" src="koa.PNG" alt="koa-cat photo">
+        </div>
+        <h2>Koa</h2>
+        <div class="profile-container">
+          <img id="Willow" src="koa.JPG" alt="koa the cat">
+          <p class="profile-info">3 mutual friends</p><br>
+          <button type="submit">Add Friend</button>
+        </div>
+      </div>
+      <div class="koa">
+        <div>
+          <img id="koa" src="random.JPG" alt="koa-cat photo">
+        </div>
+        <h2>Random Cat</h2>
+        <div class="profile-container">
+          <img id="Willow" src="random.JPG" alt="koa the cat">
+          <p class="profile-info">4 mutual friends</p><br>
+          <button type="submit">Add Friend</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
